@@ -94,3 +94,75 @@
 
   show(0);
 })();
+
+/* Ask Axe widget */
+(function () {
+  var box = document.getElementById('ask');
+  var btn = document.querySelector('.float-ask');
+  var faq = window.AXE_FAQ || [];
+  if (!box || !btn || !faq.length) { return; }
+  var log = box.querySelector('.ask-log');
+  var chips = box.querySelector('.ask-chips');
+  var form = box.querySelector('.ask-form');
+  var input = document.getElementById('ask-in');
+  var wa = (document.querySelector('.float-wa') || {}).href || '';
+  var waBase = wa.split('?')[0];
+  var started = false;
+
+  function say(text, who, link) {
+    var p = document.createElement('div');
+    p.className = 'ask-msg ' + who;
+    p.textContent = text;
+    if (link) {
+      var a = document.createElement('a');
+      a.href = link[0]; a.textContent = link[1];
+      if (link[0].indexOf('http') === 0) { a.target = '_blank'; a.rel = 'noopener'; }
+      else { a.addEventListener('click', toggle); }
+      p.appendChild(document.createElement('br')); p.appendChild(a);
+    }
+    log.appendChild(p);
+    log.scrollTop = log.scrollHeight;
+  }
+
+  function answer(text) {
+    var words = text.toLowerCase().replace(/[^a-z0-9\/\- ]/g, ' ').split(/\s+/).filter(Boolean);
+    var best = null, top = 0;
+    faq.forEach(function (f) {
+      var score = 0;
+      words.forEach(function (w) { if (f.k.indexOf(w) > -1) { score += (w.length > 4 ? 2 : 1); } });
+      if (score > top) { top = score; best = f; }
+    });
+    if (best && top >= 2) { say(best.a, 'bot', best.link); }
+    else {
+      say('I do not have a ready answer for that one. Send it to us on WhatsApp and the engineer will reply.', 'bot',
+        [waBase + '?text=' + encodeURIComponent('Hi Axe Solutions. I have a question: ' + text), 'Send this question on WhatsApp']);
+    }
+  }
+
+  function ask(text) { say(text, 'me'); setTimeout(function () { answer(text); }, 250); }
+
+  function toggle() {
+    var open = box.hidden;
+    box.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open && !started) {
+      started = true;
+      say('Hi. Ask me about our services, prices or how we work. Pick a question or type your own.', 'bot');
+      [0, 2, 4, 14].forEach(function (i) {
+        var c = document.createElement('button');
+        c.type = 'button'; c.textContent = faq[i].q;
+        c.addEventListener('click', function () { ask(faq[i].q); });
+        chips.appendChild(c);
+      });
+    }
+    if (open) { input.focus(); }
+  }
+
+  btn.addEventListener('click', toggle);
+  box.querySelector('.ask-close').addEventListener('click', toggle);
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = input.value.trim();
+    if (v) { ask(v); input.value = ''; }
+  });
+})();

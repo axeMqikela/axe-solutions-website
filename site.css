@@ -312,3 +312,31 @@ a:hover{color:var(--ink)}
 .starters{margin-top:40px}
 .starter .starter-price{font-size:44px;line-height:1;color:var(--ink);margin-top:0}
 .starter .starter-price small{color:var(--muted-2)}
+
+/* Ask Axe */
+.float-ask{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 22px;border-radius:999px;font:600 16px var(--body);border:0;cursor:pointer;background:var(--white);color:var(--ink);box-shadow:0 12px 34px rgba(0,0,0,.4)}
+.float-ask:hover{background:var(--accent-tint)}
+.ask{position:fixed;right:20px;bottom:88px;z-index:61;width:min(400px,calc(100vw - 24px));max-height:min(620px,calc(100vh - 120px));display:flex;flex-direction:column;background:var(--white);color:var(--ink);border:2px solid var(--ink);border-radius:20px;overflow:hidden;box-shadow:10px 10px 0 var(--accent),0 30px 80px rgba(0,0,0,.45)}
+.ask[hidden]{display:none}
+.ask-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;background:var(--ink);color:var(--white);padding:18px 20px}
+.ask-title{font-family:var(--display);text-transform:uppercase;font-size:26px;line-height:1}
+.ask-sub{font-size:13px;color:var(--on-dark);margin-top:6px}
+.ask-close{background:none;border:0;color:var(--white);font-size:30px;line-height:1;cursor:pointer;width:44px;height:44px;margin:-8px -10px 0 0}
+.ask-log{flex:1;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:10px;min-height:160px}
+.ask-msg{max-width:88%;padding:12px 14px;border-radius:14px;font-size:15px;line-height:1.5}
+.ask-msg.bot{background:var(--paper);align-self:flex-start;border-bottom-left-radius:4px}
+.ask-msg.me{background:var(--ink);color:var(--white);align-self:flex-end;border-bottom-right-radius:4px}
+.ask-msg a{font-weight:600;display:inline-block;margin-top:6px}
+.ask-chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 18px 14px}
+.ask-chips button{font:500 13px var(--body);padding:8px 12px;border-radius:999px;border:1.5px solid var(--ink);background:var(--white);color:var(--ink);cursor:pointer}
+.ask-chips button:hover{background:var(--accent-tint)}
+.ask-form{display:flex;gap:8px;padding:14px;border-top:1px solid var(--line-l)}
+.ask-form input{flex:1;min-width:0;padding:12px 14px;border-radius:999px;border:1.5px solid var(--ink);font:400 16px var(--body)}
+.ask-form .btn{min-height:46px;padding:10px 20px;box-shadow:none}
+@media (max-width:640px){
+  .float-ask{flex:1;justify-content:center;border-radius:12px;box-shadow:none;margin:0 4px;padding:0 8px;font-size:14px}
+  .float-cta a{font-size:14px;padding:0 8px}
+  .float-ask span{white-space:nowrap}
+  .ask{right:12px;left:12px;width:auto;bottom:78px}
+}
+@media (max-width:640px){.float-cta a,.float-ask{gap:6px;margin:0 3px}.float-cta span{white-space:nowrap}.float-cta svg{width:18px;height:18px;flex:none}}
