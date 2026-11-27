@@ -9,7 +9,7 @@
   --ink:#0F1216;--ink-2:#171B21;--ink-3:#0A0C0F;--line-d:#2A3038;--line-d2:#343B45;
   --paper:#F6F5F2;--white:#FFFFFF;--line-l:#E3E1DC;
   --text:#1B1F24;--muted:#4F5761;--muted-2:#5A626C;--on-dark:#C4CAD2;--on-dark-2:#A3ABB5;--on-dark-3:#8A939E;
-  --accent:#FF6A1A;--accent-hover:#FF8A4A;--accent-text:#B5400C;--accent-tint:#FFEFE5;
+  --accent:#ED6C19;--accent-hover:#F5884A;--accent-text:#B5400C;--accent-tint:#FFEFE5;
   --head:"Space Grotesk","Inter",system-ui,sans-serif;
   --body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --wrap:1200px;
@@ -32,7 +32,8 @@ a:hover{color:var(--ink)}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
 .brand{display:flex;align-items:center;gap:10px;color:var(--white);text-decoration:none}
 .brand:hover{color:var(--white)}
-.brand span{font-family:var(--head);font-weight:700;font-size:20px;letter-spacing:0.06em}
+.brand img{display:block;height:auto}
+.foot-brand .foot-tag{margin-top:14px;font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--on-dark)}
 .nav{display:flex;align-items:center;gap:28px;font-size:15px;font-weight:500}
 .nav a{color:var(--on-dark);text-decoration:none}
 .nav a:hover,.nav a[aria-current="page"]{color:var(--white)}
@@ -103,7 +104,8 @@ a:hover{color:var(--ink)}
 
 /* About */
 .about .wrap{display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start}
-.about-mark{flex:0 1 340px;min-width:0;aspect-ratio:4/5;border-radius:18px;background:var(--ink);display:flex;align-items:center;justify-content:center;padding:40px}
+.about-mark{flex:0 1 380px;min-width:0;aspect-ratio:1/1;border-radius:18px;background:var(--ink);display:flex;align-items:center;justify-content:center;padding:36px}
+.about-mark img{width:100%;height:auto}
 .about-body{flex:1 1 520px;min-width:0}
 .about-body p{font-size:18px;line-height:1.65;color:#3E454E;margin-top:20px}
 .facts{display:flex;flex-wrap:wrap;gap:16px;margin-top:36px}
@@ -199,6 +201,6 @@ a:hover{color:var(--ink)}
   .section{padding:72px 0}
   .hero .wrap{padding-top:48px;padding-bottom:64px}
   .panel,.form{padding:24px}
-  .about-mark{display:none}
+  .about-mark{aspect-ratio:auto;padding:28px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
