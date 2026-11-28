@@ -370,3 +370,6 @@ a:hover{color:var(--ink)}
 .svc-list a strong{display:block;font-size:18px}
 .svc-list a span{display:block;margin-top:4px;font-size:15px;line-height:1.5;color:#3E454E;font-weight:400}
 .svc-list a:hover strong,.svc-list a:focus-visible strong{color:#B5400C}
+
+.prose.narrow{max-width:780px}
+.page-hero.tall{min-height:60vh}

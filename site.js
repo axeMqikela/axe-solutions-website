@@ -65,7 +65,7 @@ if (window.top !== window.self) { try { window.top.location = window.self.locati
     quiz.querySelector('.qr-band').textContent = band;
     quiz.querySelector('.qr-text').textContent = text;
     var ul = quiz.querySelector('.qr-gaps');
-    ul.innerHTML = '';
+    while (ul.firstChild) { ul.removeChild(ul.firstChild); }
     (gaps.length ? gaps : ['Nothing urgent. Keep reviewing every quarter.']).forEach(function (g) {
       var li = document.createElement('li'); li.textContent = g; ul.appendChild(li);
     });
@@ -128,7 +128,10 @@ if (window.top !== window.self) { try { window.top.location = window.self.locati
 
   function answer(text) {
     var words = text.toLowerCase().replace(/[^a-z0-9\/\- ]/g, ' ').split(/\s+/).filter(Boolean);
+    var stop = ['do', 'does', 'what', 'who', 'where', 'how', 'can', 'could', 'you', 'your', 'we', 'our', 'us', 'i', 'my', 'me', 'the', 'a', 'an', 'is', 'are', 'it', 'to', 'for', 'of', 'and', 'or', 'in', 'on', 'with', 'help', 'need', 'want', 'please', 'have', 'get'];
+    words = words.filter(function (w) { return stop.indexOf(w) === -1; });
     var best = null, top = 0;
+    if (!words.length) { say(faq[5].a, 'bot', faq[5].link); return; }
     faq.forEach(function (f) {
       var score = 0;
       words.forEach(function (w) { if (f.k.indexOf(w) > -1) { score += (w.length > 4 ? 2 : 1); } });
