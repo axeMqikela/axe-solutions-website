@@ -1,3 +1,5 @@
+/* refuse to load inside another site's frame */
+if (window.top !== window.self) { try { window.top.location = window.self.location.href; } catch (e) { document.documentElement.style.display = 'none'; } }
 (function () {
   // Mobile menu
   var toggle = document.querySelector('.nav-toggle');
@@ -190,3 +192,5 @@
     form.querySelector('.form-done').hidden = false;
   });
 })();
+
+document.querySelectorAll('.quiz-qs').forEach(function (f) { f.addEventListener('submit', function (e) { e.preventDefault(); }); });
