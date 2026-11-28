@@ -152,7 +152,7 @@ if (window.top !== window.self) { try { window.top.location = window.self.locati
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     if (open && !started) {
       started = true;
-      say('Hi. Ask me about our services, prices or how we work. Pick a question or type your own.', 'bot');
+      say('Hi. Ask me about our services, packages or how we work. Pick a question or type your own.', 'bot');
       [0, 2, 4, 14].forEach(function (i) {
         var c = document.createElement('button');
         c.type = 'button'; c.textContent = faq[i].q;
