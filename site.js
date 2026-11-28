@@ -166,3 +166,27 @@
     if (v) { ask(v); input.value = ''; }
   });
 })();
+
+/* Contact form: hand the enquiry to the visitor's own WhatsApp or email app */
+(function () {
+  var form = document.getElementById('lead-form');
+  if (!form) { return; }
+  var via = 'wa';
+  form.querySelectorAll('button[type=submit]').forEach(function (b) {
+    b.addEventListener('click', function () { via = b.getAttribute('data-via'); });
+  });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    function v(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; }
+    var lines = ['New website enquiry', 'Name: ' + v('f-name'), 'Email: ' + v('f-email')];
+    if (v('f-org')) { lines.push('Organisation: ' + v('f-org')); }
+    if (v('f-phone')) { lines.push('Phone: ' + v('f-phone')); }
+    lines.push('', v('f-msg'));
+    var text = lines.join('\n');
+    var url = via === 'email'
+      ? 'mailto:' + form.getAttribute('data-email') + '?subject=' + encodeURIComponent('Website enquiry from ' + v('f-name')) + '&body=' + encodeURIComponent(text)
+      : form.getAttribute('data-wa') + '?text=' + encodeURIComponent(text);
+    if (via === 'email') { window.location.href = url; } else { window.open(url, '_blank', 'noopener'); }
+    form.querySelector('.form-done').hidden = false;
+  });
+})();

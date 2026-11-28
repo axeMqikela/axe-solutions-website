@@ -340,3 +340,5 @@ a:hover{color:var(--ink)}
   .ask{right:12px;left:12px;width:auto;bottom:78px}
 }
 @media (max-width:640px){.float-cta a,.float-ask{gap:6px;margin:0 3px}.float-cta span{white-space:nowrap}.float-cta svg{width:18px;height:18px;flex:none}}
+.form-send{display:flex;flex-wrap:wrap;gap:12px}
+.form-done{background:rgba(237,108,25,.14);border:1px solid var(--accent);border-radius:12px;padding:14px 16px;font-size:15px;line-height:1.5;color:var(--white)}
