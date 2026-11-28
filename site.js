@@ -70,7 +70,7 @@ if (window.top !== window.self) { try { window.top.location = window.self.locati
       var li = document.createElement('li'); li.textContent = g; ul.appendChild(li);
     });
     quiz.querySelector('.qr-gaps-title').textContent = gaps.length ? 'Your fix list' : 'Your result';
-    var summary = 'I scored ' + score + ' out of ' + qs.length + ' on your Microsoft 365 security check.' +
+    var summary = 'I scored ' + score + ' out of ' + qs.length + ' on your security check.' +
       (gaps.length ? ' Gaps: ' + gaps.join(', ') + '.' : '') + ' Can we talk?';
     quiz.querySelector('.qr-wa').setAttribute('href', waBase + '?text=' + encodeURIComponent('Hi Axe Solutions. ' + summary));
     quiz.querySelector('.qr-call').onclick = function () { if (msg) { msg.value = summary; } };

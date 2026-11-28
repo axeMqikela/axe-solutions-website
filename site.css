@@ -355,3 +355,18 @@ a:hover{color:var(--ink)}
 .creds .cred-note a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
 
 .mt-32{margin-top:32px}
+
+/* all services */
+.svc-all{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:32px 40px;margin-top:48px}
+.svc-group h3{font-family:"Space Grotesk",sans-serif;font-size:13px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--accent-d,#B5400C);padding-bottom:12px;border-bottom:2px solid var(--ink)}
+.svc-group ul{list-style:none;margin:0;padding:0}
+.svc-group li{border-bottom:1px solid var(--line-l)}
+.svc-group a{display:block;padding:12px 0;font-weight:600;font-size:16px;color:var(--ink);text-decoration:none}
+.svc-group a:hover,.svc-group a:focus-visible{color:#B5400C}
+.svc-index h2{margin:56px 0 8px}
+.svc-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 40px}
+.svc-list li{border-bottom:1px solid var(--line-l)}
+.svc-list a{display:block;padding:18px 0;text-decoration:none;color:var(--ink)}
+.svc-list a strong{display:block;font-size:18px}
+.svc-list a span{display:block;margin-top:4px;font-size:15px;line-height:1.5;color:#3E454E;font-weight:400}
+.svc-list a:hover strong,.svc-list a:focus-visible strong{color:#B5400C}
