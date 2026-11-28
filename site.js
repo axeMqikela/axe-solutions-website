@@ -197,3 +197,36 @@ if (window.top !== window.self) { try { window.top.location = window.self.locati
 })();
 
 document.querySelectorAll('.quiz-qs').forEach(function (f) { f.addEventListener('submit', function (e) { e.preventDefault(); }); });
+
+/* scroll progress bar and count-up numbers */
+(function () {
+  var bar = document.querySelector('.progress i');
+  if (bar) {
+    var tick = false;
+    var upd = function () {
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.transform = 'scaleX(' + (h > 0 ? Math.min(1, window.scrollY / h) : 0) + ')';
+      tick = false;
+    };
+    window.addEventListener('scroll', function () { if (!tick) { tick = true; window.requestAnimationFrame(upd); } }, { passive: true });
+    upd();
+  }
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nums = document.querySelectorAll('[data-count]');
+  if (!nums.length || reduce || !('IntersectionObserver' in window)) { return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (!en.isIntersecting) { return; }
+      var el = en.target, to = parseInt(el.getAttribute('data-count'), 10), from = parseInt(el.getAttribute('data-from') || '0', 10), t0 = null;
+      io.unobserve(el);
+      var step = function (ts) {
+        if (!t0) { t0 = ts; }
+        var p = Math.min(1, (ts - t0) / 1300), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(from + (to - from) * e);
+        if (p < 1) { window.requestAnimationFrame(step); }
+      };
+      window.requestAnimationFrame(step);
+    });
+  }, { threshold: 0.6 });
+  nums.forEach(function (n) { io.observe(n); });
+})();
