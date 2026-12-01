@@ -1,0 +1,36 @@
+# Axe Solutions
+
+> Axe Solutions (Pty) Ltd is a Microsoft 365, Azure and cyber security consultancy and contractor based in Riversands, Johannesburg, South Africa (CIPC 2023/154126/07). It works on site in Gauteng and remotely with businesses and managed service providers worldwide. Founder and engineer Xolela Mqikela holds Microsoft Cybersecurity Architect Expert, Microsoft Azure Solutions Architect Expert, Microsoft 365 Enterprise Administrator Expert, ISO/IEC 27001:2022 Lead Auditor and Commvault Cloud SaaS Specialist for MSP credentials, all listed on Credly.
+
+Contact: hello@axe-solutions.co.za, +27 63 320 5529 (phone and WhatsApp). Hours: Monday to Friday, 08:00 to 17:00 South African time (UTC+2). Clients start with a free 15-minute call. Work is quoted at a fixed price before it starts.
+
+## Services
+
+- [Remote Microsoft 365 and Azure contractor, worldwide](https://axe-solutions.co.za/microsoft-365-azure-contractor): projects, monthly blocks of days, cover and white-label work for MSPs
+- [Microsoft consultant Johannesburg](https://axe-solutions.co.za/microsoft-consultant-johannesburg): on-site Microsoft 365, Azure and security work across Gauteng
+- [Independent IT contractor](https://axe-solutions.co.za/independent-it-contractor)
+- [Microsoft 365 security](https://axe-solutions.co.za/microsoft-security): Conditional Access, passkeys, Defender XDR, Sentinel
+- [MFA, passkeys and Conditional Access](https://axe-solutions.co.za/mfa-passkeys-conditional-access)
+- [Microsoft Sentinel and Defender XDR monitoring](https://axe-solutions.co.za/microsoft-sentinel-security-monitoring)
+- [Email security and DMARC](https://axe-solutions.co.za/email-security-dmarc)
+- [Microsoft 365](https://axe-solutions.co.za/microsoft-365) and [Microsoft 365 migration](https://axe-solutions.co.za/microsoft-365-migration)
+- [Intune and device management](https://axe-solutions.co.za/intune-mobile-device-management)
+- [Azure](https://axe-solutions.co.za/azure) and [Azure migration](https://axe-solutions.co.za/azure-migration)
+- [Backup with Commvault Cloud](https://axe-solutions.co.za/backup)
+- [Managed services and SLA reporting](https://axe-solutions.co.za/managed-services)
+- [ISO 27001 readiness](https://axe-solutions.co.za/iso-27001-readiness) and [ISO 27001 and POPIA compliance](https://axe-solutions.co.za/iso-27001-popia-compliance)
+- [Power BI and financial reporting](https://axe-solutions.co.za/power-bi-reporting)
+- [Cyber attack help](https://axe-solutions.co.za/cyber-attack-help)
+- [All services](https://axe-solutions.co.za/services)
+
+## Guides
+
+- [SMS and voice MFA retirement (1 February 2027)](https://axe-solutions.co.za/sms-voice-mfa-retirement): dates, who is affected and a six-step passkey plan
+- [SMTP AUTH basic authentication retirement (December 2026)](https://axe-solutions.co.za/smtp-auth-basic-auth-retirement): why scan to email stops and the four supported fixes
+
+## Company
+
+- [About and credentials](https://axe-solutions.co.za/#about)
+- [Privacy notice](https://axe-solutions.co.za/privacy)
+- [LinkedIn](https://www.linkedin.com/company/axe-solutions-za/)
+- [Instagram](https://www.instagram.com/axe.solutions/)
