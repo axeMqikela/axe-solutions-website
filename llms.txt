@@ -10,6 +10,7 @@ Contact: hello@axe-solutions.co.za, +27 63 320 5529 (phone and WhatsApp). Hours:
 - [Microsoft consultant Johannesburg](https://axe-solutions.co.za/microsoft-consultant-johannesburg): on-site Microsoft 365, Azure and security work across Gauteng
 - [Independent IT contractor](https://axe-solutions.co.za/independent-it-contractor)
 - [Microsoft 365 security](https://axe-solutions.co.za/microsoft-security): Conditional Access, passkeys, Defender XDR, Sentinel
+- [Microsoft 365 Copilot readiness](https://axe-solutions.co.za/microsoft-365-copilot-readiness): oversharing clean-up, SharePoint permissions, sensitivity labels and a safe Copilot rollout
 - [MFA, passkeys and Conditional Access](https://axe-solutions.co.za/mfa-passkeys-conditional-access)
 - [Microsoft Sentinel and Defender XDR monitoring](https://axe-solutions.co.za/microsoft-sentinel-security-monitoring)
 - [Email security and DMARC](https://axe-solutions.co.za/email-security-dmarc)
