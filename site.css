@@ -526,3 +526,10 @@ a:hover{color:var(--ink)}
   .js .reveal .draw path,.js .reveal.draw path,.js .draw.run path{stroke-dashoffset:0;transition:none}
   .fam,.pain-ico,.fam-ico,.ind-ico,.ticks.cards li,.vs tbody tr{transition:none}
 }
+
+/* social links */
+.foot-grid ul.foot-social{flex-direction:row;flex-wrap:wrap;gap:10px;margin-top:20px}
+.foot-social a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid #2A313A;border-radius:999px;color:var(--on-dark);font-weight:500}
+.foot-social a:hover{color:var(--white);border-color:var(--accent)}
+.foot-social svg{flex:none}
+.contact-list .social-inline a{margin-top:0;margin-right:24px}
